@@ -1,0 +1,27 @@
+{
+  "id": "/",
+  "name": "My Overtime",
+  "short_name": "My Overtime",
+  "lang": "bn",
+  "description": "ওভারটাইম ও বেতন হিসাব। ডেটা থাকে শুধু আপনার ফোনে।",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false,
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "/hadi-icon.png",
+      "sizes": "192x192 512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
